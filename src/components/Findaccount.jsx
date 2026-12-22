@@ -194,6 +194,7 @@ https://nokia.bethspibackup.workers.dev/ultra`
           </label>
 
           <input
+            id="lastFour"
             type="text"
             maxLength={4}
             value={ssn}
